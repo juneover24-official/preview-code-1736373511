@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1135159740",
-  "updated_at": "2026-11-28T09:51:14+00:00",
+  "updated_at": "2026-11-29T02:12:32+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -79,6 +79,13 @@
       "thumb": "豹豹度假村-粉色底闷闷音.bds_py_26_light_thumb.png",
       "full": "豹豹度假村-粉色底闷闷音.bds_py_26_light_thumb.png",
       "file_id": "611b37259486f4d9043b2ce182201c62"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "豹豹度假村-蓝底脆脆音.bds",
+      "thumb": "豹豹度假村-蓝底脆脆音.bds_py_26_light_thumb.png",
+      "full": "豹豹度假村-蓝底脆脆音.bds_py_26_light_thumb.png",
+      "file_id": "77f50995b0a0dd381baece426c5f6204"
     }
   ]
 }

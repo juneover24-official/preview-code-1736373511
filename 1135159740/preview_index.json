@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1135159740",
-  "updated_at": "2026-11-30T10:50:11+00:00",
+  "updated_at": "2026-11-30T10:50:50+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -89,13 +89,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "小动物甜品-白底脆脆音ios27.bdi",
-      "thumb": "小动物甜品-白底脆脆音ios27.bdi_py_26_light_thumb.png",
-      "full": "小动物甜品-白底脆脆音ios27.bdi_py_26_light_thumb.png",
-      "file_id": "de4c1e8151f61a2e9ddb43cbfd6e0ee8"
-    },
-    {
-      "name": "乐妍底包",
       "file": "小动物甜品日-白底脆脆音.bdi",
       "thumb": "小动物甜品日-白底脆脆音.bdi_py_26_light_thumb.png",
       "full": "小动物甜品日-白底脆脆音.bdi_py_26_light_thumb.png",
@@ -107,6 +100,13 @@
       "thumb": "小动物甜品日-黄底闷闷音ios27.bdi_py_26_light_thumb.png",
       "full": "小动物甜品日-黄底闷闷音ios27.bdi_py_26_light_thumb.png",
       "file_id": "2c89f91cf13be04e462961cdac302af0"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小动物甜品-白底脆脆音ios27.bdi",
+      "thumb": "小动物甜品-白底脆脆音ios27.bdi_py_26_light_thumb.png",
+      "full": "小动物甜品-白底脆脆音ios27.bdi_py_26_light_thumb.png",
+      "file_id": "de4c1e8151f61a2e9ddb43cbfd6e0ee8"
     }
   ]
 }

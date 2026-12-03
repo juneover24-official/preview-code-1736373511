@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-03T08:00:00+00:00",
+  "updated_at": "2026-12-03T08:00:42+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -23,6 +23,13 @@
       "thumb": "小猫爱你-粉色底闷闷音-紫色背光ios27.bdi_py_26_light_thumb.png",
       "full": "小猫爱你-粉色底闷闷音-紫色背光ios27.bdi_py_26_light_thumb.png",
       "file_id": "9aeaa13ff3371779b6d64121748d4340"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "小猫爱你-粉色底闷闷音-紫色背光.bdi",
+      "thumb": "小猫爱你-粉色底闷闷音-紫色背光.bdi_py_26_light_thumb.png",
+      "full": "小猫爱你-粉色底闷闷音-紫色背光.bdi_py_26_light_thumb.png",
+      "file_id": "24372fab7412cbdfa08bd18619fd1960"
     }
   ]
 }

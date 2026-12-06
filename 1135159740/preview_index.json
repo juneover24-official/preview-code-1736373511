@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1135159740",
-  "updated_at": "2026-12-06T09:39:20+00:00",
+  "updated_at": "2026-12-06T09:40:46+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -205,6 +205,13 @@
       "thumb": "蜜瓜小企鹅-白底脆脆音无动效.bdi_py_26_light_thumb.png",
       "full": "蜜瓜小企鹅-白底脆脆音无动效.bdi_py_26_light_thumb.png",
       "file_id": "1e1bd05c93a52286af724e565bb1604f"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "蜜瓜小企鹅-绿底闷闷音有动效.bds",
+      "thumb": "蜜瓜小企鹅-绿底闷闷音有动效.bds_py_26_light_thumb.png",
+      "full": "蜜瓜小企鹅-绿底闷闷音有动效.bds_py_26_light_thumb.png",
+      "file_id": "b65d5ba95fef4c7eb5ce7110bbaff6a4"
     }
   ]
 }

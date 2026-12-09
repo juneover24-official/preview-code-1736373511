@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-09T09:33:33+00:00",
+  "updated_at": "2026-12-09T09:35:01+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -51,6 +51,13 @@
       "thumb": "薄巧甜点-薄巧底闷闷音有动效iso27.bdi_py_26_light_thumb.png",
       "full": "薄巧甜点-薄巧底闷闷音有动效iso27.bdi_py_26_light_thumb.png",
       "file_id": "bcda6d9b951de15576fe3707f9f14d52"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "薄巧甜点-白底脆脆音.bdi",
+      "thumb": "薄巧甜点-白底脆脆音.bdi_py_26_light_thumb.png",
+      "full": "薄巧甜点-白底脆脆音.bdi_py_26_light_thumb.png",
+      "file_id": "09a5ddda802a8e03372dec935f8b5ea1"
     }
   ]
 }

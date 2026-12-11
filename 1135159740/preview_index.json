@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1135159740",
-  "updated_at": "2026-12-11T08:18:15+00:00",
+  "updated_at": "2026-12-11T08:18:34+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -215,13 +215,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "心动莓莓-白底脆脆音ios27.bdi",
-      "thumb": "心动莓莓-白底脆脆音ios27.bdi_py_26_light_thumb.png",
-      "full": "心动莓莓-白底脆脆音ios27.bdi_py_26_light_thumb.png",
-      "file_id": "90deb13a5d8d16ecbc0103b7df7dfb78"
-    },
-    {
-      "name": "乐妍底包",
       "file": "心动莓莓-红色底闷闷音.bdi",
       "thumb": "心动莓莓-红色底闷闷音.bdi_py_26_light_thumb.png",
       "full": "心动莓莓-红色底闷闷音.bdi_py_26_light_thumb.png",
@@ -233,6 +226,13 @@
       "thumb": "心动莓莓-红色底闷闷音ios27.bdi_py_26_light_thumb.png",
       "full": "心动莓莓-红色底闷闷音ios27.bdi_py_26_light_thumb.png",
       "file_id": "a8252a4e1af764fdc8b2dec30852ff8c"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "心动莓莓-白底脆脆音ios27.bdi",
+      "thumb": "心动莓莓-白底脆脆音ios27.bdi_py_26_light_thumb.png",
+      "full": "心动莓莓-白底脆脆音ios27.bdi_py_26_light_thumb.png",
+      "file_id": "90deb13a5d8d16ecbc0103b7df7dfb78"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-13T12:27:02+00:00",
+  "updated_at": "2026-12-13T12:29:41+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -103,13 +103,6 @@
     },
     {
       "name": "乐妍底包",
-      "file": "芝士奶酪-黄底闷闷音ios27.bdi",
-      "thumb": "芝士奶酪-黄底闷闷音ios27.bdi_py_26_light_thumb.png",
-      "full": "芝士奶酪-黄底闷闷音ios27.bdi_py_26_light_thumb.png",
-      "file_id": "d06d5c72bdf70cd6b6f801888692af91"
-    },
-    {
-      "name": "乐妍底包",
       "file": "芝士奶酪-白底脆脆音.bdi",
       "thumb": "芝士奶酪-白底脆脆音.bdi_py_26_light_thumb.png",
       "full": "芝士奶酪-白底脆脆音.bdi_py_26_light_thumb.png",
@@ -121,6 +114,13 @@
       "thumb": "芝士奶酪-白底脆脆音.bds_py_26_light_thumb.png",
       "full": "芝士奶酪-白底脆脆音.bds_py_26_light_thumb.png",
       "file_id": "a73bb6f33c494c1c8ad5f24182b0b24a"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "芝士奶酪-黄底闷闷音ios27.bdi",
+      "thumb": "芝士奶酪-黄底闷闷音ios27.bdi_py_26_light_thumb.png",
+      "full": "芝士奶酪-黄底闷闷音ios27.bdi_py_26_light_thumb.png",
+      "file_id": "d06d5c72bdf70cd6b6f801888692af91"
     }
   ]
 }

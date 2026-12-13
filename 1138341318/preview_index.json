@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-13T12:31:00+00:00",
+  "updated_at": "2026-12-13T12:35:16+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -121,6 +121,13 @@
       "thumb": "芝士奶酪-白底脆脆音.bds_py_26_light_thumb.png",
       "full": "芝士奶酪-白底脆脆音.bds_py_26_light_thumb.png",
       "file_id": "a73bb6f33c494c1c8ad5f24182b0b24a"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "芝士奶酪-黄底闷闷音.bds",
+      "thumb": "芝士奶酪-黄底闷闷音.bds_py_26_light_thumb.png",
+      "full": "芝士奶酪-黄底闷闷音.bds_py_26_light_thumb.png",
+      "file_id": "c19980f8aa6ccc350017bc6b831dc68f"
     }
   ]
 }

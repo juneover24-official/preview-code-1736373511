@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-17T08:31:39+00:00",
+  "updated_at": "2026-12-17T08:31:49+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -138,17 +138,17 @@
     },
     {
       "name": "乐妍底包",
-      "file": "甜食小记-米色底闷闷音无光波ios27.bdi",
-      "thumb": "甜食小记-米色底闷闷音无光波ios27.bdi_py_26_light_thumb.png",
-      "full": "甜食小记-米色底闷闷音无光波ios27.bdi_py_26_light_thumb.png",
-      "file_id": "a8c433529bc875534a4c5a6897fa9fe6"
-    },
-    {
-      "name": "乐妍底包",
       "file": "甜食小记-白色底脆脆音有光波ios27.bdi",
       "thumb": "甜食小记-白色底脆脆音有光波ios27.bdi_py_26_light_thumb.png",
       "full": "甜食小记-白色底脆脆音有光波ios27.bdi_py_26_light_thumb.png",
       "file_id": "07f6a4d7af40a99dca1bab7e2c65b34c"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "甜食小记-米色底闷闷音无光波ios27.bdi",
+      "thumb": "甜食小记-米色底闷闷音无光波ios27.bdi_py_26_light_thumb.png",
+      "full": "甜食小记-米色底闷闷音无光波ios27.bdi_py_26_light_thumb.png",
+      "file_id": "a8c433529bc875534a4c5a6897fa9fe6"
     }
   ]
 }

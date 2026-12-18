@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-17T10:22:11+00:00",
+  "updated_at": "2026-12-18T13:37:10+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -163,6 +163,13 @@
       "thumb": "甜食小记-米色底闷闷音有光波.bdi_py_26_light_thumb.png",
       "full": "甜食小记-米色底闷闷音有光波.bdi_py_26_light_thumb.png",
       "file_id": "9d343609b3d52a472b9a132fe6900a73"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "甜食小记-米色底闷闷音有光波.bds",
+      "thumb": "甜食小记-米色底闷闷音有光波.bds_py_26_light_thumb.png",
+      "full": "甜食小记-米色底闷闷音有光波.bds_py_26_light_thumb.png",
+      "file_id": "0522e918f994177d3c62a6b92661bd07"
     }
   ]
 }

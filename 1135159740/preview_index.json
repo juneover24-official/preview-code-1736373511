@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1135159740",
-  "updated_at": "2026-12-11T08:42:57+00:00",
+  "updated_at": "2026-12-19T09:56:27+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -247,6 +247,13 @@
       "thumb": "心动莓莓-白底脆脆音.bdi_py_26_light_thumb.png",
       "full": "心动莓莓-白底脆脆音.bdi_py_26_light_thumb.png",
       "file_id": "4b832daf18d26d3141337fac721f2ba2"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "熊熊鼠鼠贪吃记-米色底闷闷音.bdi",
+      "thumb": "熊熊鼠鼠贪吃记-米色底闷闷音.bdi_py_26_light_thumb.png",
+      "full": "熊熊鼠鼠贪吃记-米色底闷闷音.bdi_py_26_light_thumb.png",
+      "file_id": "c23da7e1a1e0c87bda1655f5159478dc"
     }
   ]
 }

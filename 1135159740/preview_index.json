@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1135159740",
-  "updated_at": "2026-12-19T10:01:46+00:00",
+  "updated_at": "2026-12-19T10:03:00+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -282,6 +282,13 @@
       "thumb": "萌物小熊猫-白底脆脆音ios27.bdi_py_26_light_thumb.png",
       "full": "萌物小熊猫-白底脆脆音ios27.bdi_py_26_light_thumb.png",
       "file_id": "b9e0ba9fd5112dcb9c9dc75ae521d13d"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "萌物小熊猫-橙色底闷闷音ios27.bdi",
+      "thumb": "萌物小熊猫-橙色底闷闷音ios27.bdi_py_26_light_thumb.png",
+      "full": "萌物小熊猫-橙色底闷闷音ios27.bdi_py_26_light_thumb.png",
+      "file_id": "76f9d6a2499209595be71b159cd7f820"
     }
   ]
 }

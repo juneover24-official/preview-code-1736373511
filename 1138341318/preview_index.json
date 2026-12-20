@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-20T10:26:51+00:00",
+  "updated_at": "2026-12-20T10:54:01+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -201,17 +201,17 @@
     },
     {
       "name": "乐妍底包",
-      "file": "奶牛牧场-白底脆脆音.bdi",
-      "thumb": "奶牛牧场-白底脆脆音.bdi_py_26_light_thumb.png",
-      "full": "奶牛牧场-白底脆脆音.bdi_py_26_light_thumb.png",
-      "file_id": "62a1603aa04a390e0c26a16e22be367b"
-    },
-    {
-      "name": "乐妍底包",
       "file": "奶牛牧场-绿底闷闷音ios27.bdi",
       "thumb": "奶牛牧场-绿底闷闷音ios27.bdi_py_26_light_thumb.png",
       "full": "奶牛牧场-绿底闷闷音ios27.bdi_py_26_light_thumb.png",
       "file_id": "395358e9a82b6f0aa78ae668baae931c"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "奶牛牧场-白底脆脆音.bdi",
+      "thumb": "奶牛牧场-白底脆脆音.bdi_py_26_light_thumb.png",
+      "full": "奶牛牧场-白底脆脆音.bdi_py_26_light_thumb.png",
+      "file_id": "62a1603aa04a390e0c26a16e22be367b"
     }
   ]
 }

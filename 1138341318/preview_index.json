@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-22T13:25:19+00:00",
+  "updated_at": "2026-12-23T14:35:31+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -240,6 +240,13 @@
       "thumb": "圣诞来信-格纹底闷闷音-烟花动效.bdi_py_26_light_thumb.png",
       "full": "圣诞来信-格纹底闷闷音-烟花动效.bdi_py_26_light_thumb.png",
       "file_id": "f8d91707bef743fbffcb56992f9204e5"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "圣诞来信-白底脆脆音-跳跃版动效.bds",
+      "thumb": "圣诞来信-白底脆脆音-跳跃版动效.bds_py_26_light_thumb.png",
+      "full": "圣诞来信-白底脆脆音-跳跃版动效.bds_py_26_light_thumb.png",
+      "file_id": "7552ce5be8b62eb768015dfae1889923"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-26T12:28:37+00:00",
+  "updated_at": "2026-12-26T17:56:30+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -303,6 +303,13 @@
       "thumb": "冬日印象-米色底闷闷音.bdi_py_26_light_thumb.png",
       "full": "冬日印象-米色底闷闷音.bdi_py_26_light_thumb.png",
       "file_id": "81336888e935f21c54239b0c72c0e6bb"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "冬日印象-波点底脆脆音.bds",
+      "thumb": "冬日印象-波点底脆脆音.bds_py_26_light_thumb.png",
+      "full": "冬日印象-波点底脆脆音.bds_py_26_light_thumb.png",
+      "file_id": "9337779b027e2e6a137e350297e05493"
     }
   ]
 }

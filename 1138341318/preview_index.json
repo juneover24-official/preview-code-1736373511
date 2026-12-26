@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-24T10:40:13+00:00",
+  "updated_at": "2026-12-26T12:01:36+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -275,6 +275,13 @@
       "thumb": "忙碌熊熊-有底色闷闷音ios27.bdi_py_26_light_thumb.png",
       "full": "忙碌熊熊-有底色闷闷音ios27.bdi_py_26_light_thumb.png",
       "file_id": "f221af19452a35c3794bab43ebec0e2d"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "冬日印象-波点底脆脆音ios27.bdi",
+      "thumb": "冬日印象-波点底脆脆音ios27.bdi_py_26_light_thumb.png",
+      "full": "冬日印象-波点底脆脆音ios27.bdi_py_26_light_thumb.png",
+      "file_id": "b8c5f47e4b37f76d289c7493bf484c9b"
     }
   ]
 }

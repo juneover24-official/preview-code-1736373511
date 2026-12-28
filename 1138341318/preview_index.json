@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-28T13:08:35+00:00",
+  "updated_at": "2026-12-28T13:26:41+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -345,6 +345,13 @@
       "thumb": "系轻松熊吖-白底脆脆音ios27.bdi_py_26_light_thumb.png",
       "full": "系轻松熊吖-白底脆脆音ios27.bdi_py_26_light_thumb.png",
       "file_id": "500d762e03da7eecd2628ac0a0e176b9"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "系轻松熊吖-白底脆脆音.bdi",
+      "thumb": "系轻松熊吖-白底脆脆音.bdi_py_26_light_thumb.png",
+      "full": "系轻松熊吖-白底脆脆音.bdi_py_26_light_thumb.png",
+      "file_id": "e6e3a0edcf68387da469972925234b5e"
     }
   ]
 }

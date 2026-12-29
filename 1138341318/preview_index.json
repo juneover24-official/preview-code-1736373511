@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1138341318",
-  "updated_at": "2026-12-29T13:19:30+00:00",
+  "updated_at": "2026-12-29T13:23:31+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -376,17 +376,17 @@
     },
     {
       "name": "乐妍底包",
-      "file": "在原地等你-闷闷音有动效.bdi",
-      "thumb": "在原地等你-闷闷音有动效.bdi_py_26_light_thumb.png",
-      "full": "在原地等你-闷闷音有动效.bdi_py_26_light_thumb.png",
-      "file_id": "776d53b7cc93ad734d8400e4bd97be9b"
-    },
-    {
-      "name": "乐妍底包",
       "file": "在原地等你-脆脆音无动效.bdi",
       "thumb": "在原地等你-脆脆音无动效.bdi_py_26_light_thumb.png",
       "full": "在原地等你-脆脆音无动效.bdi_py_26_light_thumb.png",
       "file_id": "2f14503d4e0b7c84c179935dd4f754da"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "在原地等你-闷闷音有动效.bdi",
+      "thumb": "在原地等你-闷闷音有动效.bdi_py_26_light_thumb.png",
+      "full": "在原地等你-闷闷音有动效.bdi_py_26_light_thumb.png",
+      "file_id": "776d53b7cc93ad734d8400e4bd97be9b"
     }
   ]
 }

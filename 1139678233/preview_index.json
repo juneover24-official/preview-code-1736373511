@@ -1,7 +1,7 @@
 {
   "qq_number": "1736373511",
   "group_number": "1139678233",
-  "updated_at": "2027-01-02T11:08:40+00:00",
+  "updated_at": "2027-01-02T11:39:56+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -30,6 +30,13 @@
       "thumb": "甜蜜时刻-白底脆脆音ios27.bdi_py_26_light_thumb.png",
       "full": "甜蜜时刻-白底脆脆音ios27.bdi_py_26_light_thumb.png",
       "file_id": "2e8ad61da48f30e0b21e68e11b59951b"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "甜蜜时刻-黄底脆脆音.bdi",
+      "thumb": "甜蜜时刻-黄底脆脆音.bdi_py_26_light_thumb.png",
+      "full": "甜蜜时刻-黄底脆脆音.bdi_py_26_light_thumb.png",
+      "file_id": "22ca968ab69960cca1ec38fab0df0d3a"
     }
   ]
 }
